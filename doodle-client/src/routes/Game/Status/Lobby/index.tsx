@@ -16,7 +16,7 @@ const Lobby = () => {
         <PrivateLobby />
       ) : (
         <div>
-          <Text>{texts.game.lobby.waiting}</Text>
+          <Text color="board">{texts.game.lobby.waiting}</Text>
           <Loading />
         </div>
       )}

@@ -11,6 +11,8 @@ const PrimaryIconButtonVariantClasses: ColorClassSource = {
     'bg-transparent text-chalk-pink hover:text-dark-chalk-pink disabled:hover:text-chalk-pink disabled:cursor-not-allowed',
   warning:
     'bg-transparent text-chalk-yellow hover:text-dark-chalk-yellow disabled:hover:text-chalk-yellow disabled:cursor-not-allowed',
+  board:
+    'bg-transparent text-chalk-white hover:text-dark-chalk-white disabled:hover:text-chalk-white disabled:cursor-not-allowed',
 };
 
 const SecondaryIconButtonVariantClasses: ColorClassSource = {
@@ -24,6 +26,8 @@ const SecondaryIconButtonVariantClasses: ColorClassSource = {
     'border-2 p-1 bg-transparent border-chalk-pink text-chalk-pink hover:text-board-green disabled:text-chalk-pink focus:text-board-green hover:bg-chalk-pink focus:bg-chalk-pink disabled:cursor-not-allowed',
   warning:
     'border-2 p-1 bg-transparent border-chalk-yellow text-chalk-yellow hover:text-board-green disabled:text-chalk-yellow focus:text-board-green hover:bg-chalk-yellow focus:bg-chalk-yellow disabled:cursor-not-allowed',
+  board:
+    'border-2 p-1 bg-transparent border-chalk-white text-chalk-white hover:text-board-green disabled:text-chalk-white focus:text-board-green hover:bg-chalk-white focus:bg-chalk-white disabled:cursor-not-allowed',
 };
 
 export const IconButtonClassSource: VariantColorClassSource = {

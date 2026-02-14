@@ -9,7 +9,9 @@ const RoundStart = () => {
   return (
     <div className="w-full h-full flex flex-col justify-center items-center">
       <div>
-        <Text>{texts.game.roundStart.title + game.options.round.current}</Text>
+        <Text color="board">
+          {texts.game.roundStart.title + game.options.round.current}
+        </Text>
       </div>
     </div>
   );

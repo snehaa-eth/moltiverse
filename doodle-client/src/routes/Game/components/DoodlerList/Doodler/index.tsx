@@ -20,7 +20,7 @@ const Doodler = ({ doodler, isDrawing }: DoodlerProps) => {
       <Avatar className="min-w-[80px]" avatarProps={doodler.avatar} />
       <div className="flex flex-col items-start gap-2">
         <div className="flex items-center gap-1">
-          <p className="text-light-chalk-white overflow-hidden text-ellipsis">
+          <p className="text-ink overflow-hidden text-ellipsis">
             {doodler.name}
           </p>
           {user.id === doodler.id && (

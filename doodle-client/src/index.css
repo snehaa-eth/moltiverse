@@ -3,13 +3,13 @@
 @tailwind utilities;
 
 :root {
-  --background-primary: #071f19;
-  --background-shadow: #04120e;
-  --text-white: #efefef;
-  --text-blue: #a1c8e1;
-  --text-green: #a4d8b2;
-  --text-pink: #f3bac8;
-  --text-yellow: #f7e99e;
+  --background-primary: #f5edff;
+  --background-shadow: #dcd1ff;
+  --text-white: #1b103f;
+  --text-blue: #7e63ff;
+  --text-green: #a36dff;
+  --text-pink: #ff7ed7;
+  --text-yellow: #f9d9ff;
 }
 
 @font-face {
@@ -33,9 +33,9 @@ body {
   color: var(--text-white);
   min-height: 100vh;
   margin: 0;
-  font-family: 'SolidChalk', -apple-system, BlinkMacSystemFont, 'Segoe UI',
-    'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans',
-    'Helvetica Neue', sans-serif;
+  font-family: 'SketchChalk', 'SolidChalk', -apple-system, BlinkMacSystemFont,
+    'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans',
+    'Droid Sans', 'Helvetica Neue', sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -57,8 +57,8 @@ code {
 }
 ::-webkit-scrollbar-thumb {
   border-radius: 4px;
-  background-color: #f7e99e;
+  background-color: #b392ff;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background-color: #837b52;
+  background-color: #8a5cff;
 }

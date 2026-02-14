@@ -104,7 +104,7 @@ const PrivateLobby = () => {
                   <option
                     key={opt}
                     value={opt}
-                    className="bg-light-board-green text-chalk-white"
+                    className="bg-light-board-green text-ink"
                   >
                     {opt}
                   </option>
@@ -128,7 +128,7 @@ const PrivateLobby = () => {
                   <option
                     key={opt}
                     value={opt}
-                    className="bg-light-board-green text-chalk-white"
+                    className="bg-light-board-green text-ink"
                   >
                     {opt}
                   </option>

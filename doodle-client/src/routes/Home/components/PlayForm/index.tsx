@@ -137,11 +137,11 @@ const PlayForm = ({ roomId, ...props }: PlayFormProps) => {
     <div {...props}>
       <form className="p-8 rounded-xl flex flex-col gap-8" noValidate>
         <div className="relative">
-          <div className="absolute right-0 bottom-0">
+          <div className="absolute right-0 bottom-0 rounded-full bg-dark-board-green p-3 shadowed">
             <IconButton
               variant="primary"
-              color="warning"
-              className="text-2xl"
+              color="primary"
+              className="text-2xl text-chalk-white"
               onClick={handleRandomizeAvatar}
               type="button"
               tooltip="Randomize"
@@ -154,7 +154,7 @@ const PlayForm = ({ roomId, ...props }: PlayFormProps) => {
           autoFocus
           type="text"
           placeholder={texts.home.form.input.name.placeholder}
-          className="w-100 transition-colors bg-transparent border-chalk-green border-b-4 placeholder-light-chalk-white p-2 outline-none text-center text-chalk-white invalid:border-chalk-white"
+          className="w-100 transition-colors bg-transparent border-chalk-green border-b-4 placeholder-ink p-2 outline-none text-center text-ink invalid:border-chalk-white"
           value={userInfo.name}
           required
           onChange={handleNameChange}

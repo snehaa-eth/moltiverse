@@ -63,10 +63,10 @@ const HunchList = (props: HTMLAttributes<HTMLDivElement>) => {
   return (
     <div {...props}>
       <div className="p-4 bg-card-surface-2 rounded-lg shadowed flex-1 flex flex-col h-full min-h-0">
-        <h1 className="text-lg whitespace-nowrap text-chalk-white">
+        <h1 className="text-lg whitespace-nowrap text-ink">
           {texts.game.hunchList.sectionTitle}
         </h1>
-        <hr className="my-2 text-chalk-white" />
+        <hr className="my-2 border border-light-chalk-white" />
         <ul
           ref={listRef}
           className="my-2 flex-1 overflow-y-scroll overflow-x-hidden bg-scroll min-h-0"
@@ -77,7 +77,7 @@ const HunchList = (props: HTMLAttributes<HTMLDivElement>) => {
               key={index}
               className={`flex flex-row items-start my-1 rounded-lg whitespace-pre-wrap break-all hyphens-none ${
                 hunch.isSystemMessage
-                  ? 'justify-center [&>p]:text-light-chalk-green px-2'
+                  ? 'justify-center [&>p]:text-ink px-2'
                   : 'justify-start'
               }`}
             />
@@ -88,11 +88,11 @@ const HunchList = (props: HTMLAttributes<HTMLDivElement>) => {
             type="text"
             value={hunch}
             placeholder={texts.game.hunchList.input.placeholder}
-            className="w-full bg-dark-board-green rounded-lg p-2 outline-none text-sm font-thin disabled:cursor-not-allowed"
+            className="w-full bg-dark-board-green rounded-lg p-2 outline-none text-sm font-thin text-chalk-white placeholder-chalk-white disabled:cursor-not-allowed"
             onKeyDown={handleSendHunch}
             onChange={handleChangeHunch}
           />
-          <p className="text-[0.2em] text-light-chalk-white">
+          <p className="text-[0.2em] text-ink">
             {texts.game.hunchList.input.caption}
           </p>
         </div>

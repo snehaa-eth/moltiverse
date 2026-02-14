@@ -31,7 +31,9 @@ const ChooseWord = ({ wordOptions }: ChooseWordInterface) => {
     return (
       <div className="w-full h-full flex flex-col justify-center items-center">
         <div>
-          <Text>{drawer?.name + texts.game.chooseWord.title.hunchers}</Text>
+          <Text color="board">
+            {drawer?.name + texts.game.chooseWord.title.hunchers}
+          </Text>
           <Loading />
         </div>
       </div>
@@ -40,7 +42,7 @@ const ChooseWord = ({ wordOptions }: ChooseWordInterface) => {
 
   return (
     <div className="w-full h-full flex flex-col gap-5 justify-center items-center">
-      <Text>{texts.game.chooseWord.title.drawer}</Text>
+      <Text color="board">{texts.game.chooseWord.title.drawer}</Text>
       <div className="flex flex-row flex-wrap justify-center gap-5">
         {wordOptions ? (
           wordOptions.map((word, index) => (

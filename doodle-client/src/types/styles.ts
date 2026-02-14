@@ -3,7 +3,8 @@ export type ColorType =
   | 'secondary'
   | 'success'
   | 'error'
-  | 'warning';
+  | 'warning'
+  | 'board';
 
 export type VariantType = 'primary' | 'secondary';
 

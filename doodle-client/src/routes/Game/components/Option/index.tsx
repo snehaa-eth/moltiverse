@@ -16,7 +16,7 @@ const Option = ({ icon, label, isSelected, ...rest }: OptionProps) => {
       icon={icon}
       tooltip={label}
       className={`p-2 ${
-        !rest.disabled ? 'text-dark-chalk-white' : 'text-chalk-white'
+        !rest.disabled ? 'text-ink' : 'text-light-chalk-white'
       } ${
         isSelected
           ? '!bg-chalk-yellow scale-125'

@@ -1,6 +1,6 @@
-import { VariantColorClassSource } from '@/types/styles';
+import { ColorClassSource, VariantColorClassSource } from '@/types/styles';
 
-const PrimarySnackbarVariantClasses = {
+const PrimarySnackbarVariantClasses: ColorClassSource = {
   primary:
     'bg-chalk-white text-board-green [&>.line-loader]:bg-light-chalk-white',
   secondary:
@@ -10,9 +10,11 @@ const PrimarySnackbarVariantClasses = {
   error: 'bg-chalk-pink text-board-green [&>.line-loader]:bg-light-chalk-pink',
   warning:
     'bg-chalk-yellow text-board-green [&>.line-loader]:bg-light-chalk-yellow',
+  board:
+    'bg-dark-board-green text-chalk-white [&>.line-loader]:bg-light-chalk-white',
 };
 
-const SecondarySnackbarVariantClasses = {
+const SecondarySnackbarVariantClasses: ColorClassSource = {
   primary:
     'bg-chalk-white text-board-green [&>.line-loader]:bg-light-chalk-white',
   secondary:
@@ -22,6 +24,8 @@ const SecondarySnackbarVariantClasses = {
   error: 'bg-chalk-pink text-board-green [&>.line-loader]:bg-light-chalk-pink',
   warning:
     'bg-chalk-yellow text-board-green [&>.line-loader]:bg-light-chalk-yellow',
+  board:
+    'bg-dark-board-green text-chalk-white [&>.line-loader]:bg-light-chalk-white',
 };
 
 export const SnackbarClassSource: VariantColorClassSource = {

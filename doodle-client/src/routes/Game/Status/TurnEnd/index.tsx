@@ -23,13 +23,15 @@ const TurnEnd = ({ scores }: TurnEndProps) => {
   return (
     <div className="w-full h-full flex flex-col justify-center items-center p-5">
       <div>
-        <Text>{texts.game.turnEnd.title + ` “${game.options.word}”`}</Text>
+        <Text color="board">
+          {texts.game.turnEnd.title + ` “${game.options.word}”`}
+        </Text>
       </div>
       <table className="mt-3">
         {doodlersWithScores.map((doodler) => (
           <tr key={doodler.id} className="[&>td]:p-3">
             <td>
-              <Text>{doodler.name}</Text>
+              <Text color="board">{doodler.name}</Text>
             </td>
             <td>
               <Text color={doodler.score > 0 ? 'success' : 'error'}>
